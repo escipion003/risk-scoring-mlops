@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+# Entornos
+venv/
+.env
+*.env
+# Data (no subir datos crudos a GitHub)
+data/raw/
+data/external/
+# MLflow
+mlruns/
+# Notebooks checkpoints
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
